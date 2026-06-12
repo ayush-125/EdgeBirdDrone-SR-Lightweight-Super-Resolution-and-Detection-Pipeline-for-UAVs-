@@ -1,2 +1,2 @@
 # EdgeBirdDrone-SR-Lightweight-Super-Resolution-and-Detection-Pipeline-for-UAVs-
-hybrid edge-compatible pipeline designed to accurately distinguish drones from birds in aerial imagery. By combining the state-of-the-art YOLOv11 object detector with a MobileNet backbone and AutoLUT-MuLUT super-resolution
+This repository hosts a hybrid edge-compatible pipeline designed to accurately distinguish drones from birds in aerial imagery. By combining the state-of-the-art YOLOv11 object detector with a MobileNet backbone and AutoLUT-MuLUT super-resolution, this lightweight framework reprocesses and enhances small or low-confidence bounding boxes to ensure maximum detection reliability without sacrificing real-time efficiency on edge devices.
